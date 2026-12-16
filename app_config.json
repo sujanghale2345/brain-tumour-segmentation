@@ -1,0 +1,24 @@
+{
+  "architecture": "Unet",
+  "encoder_name": "resnet34",
+  "encoder_weights": null,
+  "in_channels": 3,
+  "classes": 1,
+  "image_size": 256,
+  "threshold": 0.5,
+  "imagenet_mean": [
+    0.48500001430511475,
+    0.4560000002384186,
+    0.4059999883174896
+  ],
+  "imagenet_std": [
+    0.2290000021457672,
+    0.2240000069141388,
+    0.22499999403953552
+  ],
+  "input_channel_order": [
+    "pre_contrast",
+    "FLAIR",
+    "post_contrast"
+  ]
+}
